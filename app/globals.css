@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply text-slate-900 antialiased min-h-screen;
+  background: radial-gradient(circle at 20% 20%, #eef2ff 0, #fdf4ff 35%, #f8fafc 70%),
+    radial-gradient(circle at 80% 0%, #e0f2fe 0, #f8fafc 45%);
+}
+
+a {
+  @apply text-brand-accent;
+}
+
+::selection {
+  background-color: rgba(99, 102, 241, 0.15);
+}
+

@@ -1,0 +1,43 @@
+id,name,category,abv_percent,default_serving_ml,image_url,source
+beer_pint,Beer - Lager Pint 500ml,beer,5,500,https://images.unsplash.com/photo-1542831371-d531d36971e6,common
+beer_bottle,Beer - Lager Bottle 330ml,beer,5,330,https://images.unsplash.com/photo-1514361892635-6e122620e4d1,common
+beer_wheat,Wheat Beer 500ml,beer,5.5,500,https://images.unsplash.com/photo-1489515217757-5fd1be406fef,common
+beer_ipa,IPA 440ml,beer,6.5,440,https://images.unsplash.com/photo-1504674900247-0877df9cc836,common
+beer_session,Session IPA 330ml,beer,4.5,330,,common
+beer_stout,Stout 440ml,beer,6,440,,common
+cider_pint,Cider Pint 500ml,cider,4.5,500,,common
+cider_bottle,Cider Bottle 330ml,cider,4.7,330,,common
+wine_glass_red,Red Wine Glass 150ml,wine,12.5,150,https://images.unsplash.com/photo-1514361892635-6e122620e4d1,common
+wine_glass_white,White Wine Glass 150ml,wine,11.5,150,,common
+wine_large,Large Wine Glass 200ml,wine,12,200,,common
+wine_sparkling,Sparkling Wine 125ml,wine,11,125,https://images.unsplash.com/photo-1527169402691-feff5539e52c,common
+wine_rose,Rosé Wine Glass 150ml,wine,12,150,,common
+port,Port 90ml,wine,20,90,,common
+vermouth,Vermouth 90ml,wine,16,90,,common
+spirit_vodka_shot,Vodka Shot 44ml,spirit,40,44,https://images.unsplash.com/photo-1521017432531-fbd92d768814,common
+spirit_gin_shot,Gin Shot 44ml,spirit,40,44,,common
+spirit_whisky_shot,Whiskey Shot 44ml,spirit,40,44,,common
+spirit_tequila_shot,Tequila Shot 44ml,spirit,38,44,,common
+spirit_rum_shot,Rum Shot 44ml,spirit,40,44,,common
+longdrink_gnt,Gin & Tonic 250ml,mixed,12,250,https://images.unsplash.com/photo-1504674900247-0877df9cc836,est
+longdrink_rum_cola,Rum & Cola 330ml,mixed,11,330,,est
+longdrink_whisky_ginger,Whiskey Ginger 330ml,mixed,12,330,,est
+longdrink_vodka_soda,Vodka Soda 250ml,mixed,10,250,,est
+cocktail_margarita,Margarita 150ml,cocktail,27,150,https://images.unsplash.com/photo-1504674900247-0877df9cc836,est
+cocktail_mojito,Mojito 300ml,cocktail,13,300,https://images.unsplash.com/photo-1509042239860-f550ce710b93,est
+cocktail_oldfashioned,Old Fashioned 120ml,cocktail,32,120,,est
+cocktail_martini,Martini 120ml,cocktail,32,120,,est
+cocktail_negroni,Negroni 100ml,cocktail,24,100,,est
+cocktail_aperolspritz,Aperol Spritz 250ml,cocktail,11,250,https://images.unsplash.com/photo-1504674900247-0877df9cc836,est
+cocktail_bellini,Bellini 150ml,cocktail,10,150,,est
+cocktail_cosmo,Cosmopolitan 120ml,cocktail,27,120,,est
+cocktail_whiterussian,White Russian 150ml,cocktail,20,150,,est
+cocktail_amaretto_sour,Amaretto Sour 150ml,cocktail,16,150,,est
+cocktail_daiquiri,Daiquiri 150ml,cocktail,25,150,,est
+cocktail_caipirinha,Caipirinha 200ml,cocktail,18,200,,est
+cocktail_pina_colada,Piña Colada 250ml,cocktail,13,250,,est
+cocktail_sangria,Sangria Glass 250ml,cocktail,9,250,,est
+beer_nonalc,Non-alcoholic Beer 330ml,beer,0.5,330,,common
+wine_nonalc,Non-alcoholic Wine Glass 150ml,wine,0.5,150,,common
+custom,Custom drink,other,12,150,,user
+
