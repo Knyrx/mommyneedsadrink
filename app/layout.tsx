@@ -33,7 +33,7 @@ export default function RootLayout({
               <Link href="/" className="flex items-center gap-3">
                 <div className="rounded-full bg-gradient-to-br from-pink-200 via-rose-200 to-amber-100 p-1 shadow-inner">
                   <Image
-                    src="/logo.png"
+                    src={logoPath}
                     alt="Mommyneedsadrink logo"
                     width={40}
                     height={40}
