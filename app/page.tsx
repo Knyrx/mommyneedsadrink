@@ -90,10 +90,7 @@ export default function Home() {
     <main className="mx-auto flex max-w-5xl flex-col gap-6 px-4 py-8">
       <header className="flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
         <div className="space-y-2">
-          <p className="text-sm font-medium uppercase tracking-wide text-slate-500">
-            Mommyneedsadrink
-          </p>
-          <h1 className="text-3xl font-semibold text-slate-900">Abklingzeit für Muttermilch</h1>
+          <h1 className="text-3xl font-semibold text-slate-900">Sober Countdown</h1>
           <p className="text-sm text-slate-600">
             Schätzungen basierend auf deinem Profil.{" "}
            

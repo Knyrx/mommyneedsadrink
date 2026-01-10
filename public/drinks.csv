@@ -1,16 +1,16 @@
 id,name,category,abv_percent,default_serving_ml,image_url,source
-beer_pint,Beer - Lager Pint 500ml,beer,5,500,https://images.unsplash.com/photo-1542831371-d531d36971e6,common
-beer_bottle,Beer - Lager Bottle 330ml,beer,5,330,https://images.unsplash.com/photo-1514361892635-6e122620e4d1,common
-beer_wheat,Wheat Beer 500ml,beer,5.5,500,https://images.unsplash.com/photo-1489515217757-5fd1be406fef,common
-beer_ipa,IPA 440ml,beer,6.5,440,https://images.unsplash.com/photo-1504674900247-0877df9cc836,common
+beer_pint,Beer - Lager Pint 500ml,beer,5,500,https://m.media-amazon.com/images/I/51QxavljjvL.jpg,common
+beer_bottle,Beer - Lager Bottle 330ml,beer,5,330,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRn3Az53ELoxwdcxP5XEMU7OwmpF_Zlkyq71w&s,common
+beer_wheat,Wheat Beer 500ml,beer,5.5,500,https://cdn.webshopapp.com/shops/218525/files/362485573/image.jpg,common
+beer_ipa,IPA 440ml,beer,6.5,440,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgiMZx6Pu70IH1Jjwi2nof4E-t7ku39O7C4Q&s,common
 beer_session,Session IPA 330ml,beer,4.5,330,,common
 beer_stout,Stout 440ml,beer,6,440,,common
 cider_pint,Cider Pint 500ml,cider,4.5,500,,common
 cider_bottle,Cider Bottle 330ml,cider,4.7,330,,common
-wine_glass_red,Red Wine Glass 150ml,wine,12.5,150,https://images.unsplash.com/photo-1514361892635-6e122620e4d1,common
-wine_glass_white,White Wine Glass 150ml,wine,11.5,150,,common
+wine_glass_red,Red Wine Glass 150ml,wine,12.5,150,https://cdn2.drinkstuff.com/prod-products/large/3/FE2752DA98A8B0E930A20E5C6A82C567.png,common
+wine_glass_white,White Wine Glass 150ml,wine,11.5,150,https://cdn2.drinkstuff.com/prod-products/large/3/12D1B31B6917646C577155637B835950.png,common
 wine_large,Large Wine Glass 200ml,wine,12,200,,common
-wine_sparkling,Sparkling Wine 125ml,wine,11,125,https://images.unsplash.com/photo-1527169402691-feff5539e52c,common
+wine_sparkling,Sparkling Wine 125ml,wine,11,125,https://cdn.idealo.com/folder/Product/202057/9/202057927/s2_produktbild_gross_14/villeroy-boch-rose-garden-weissweinkelch-125ml-4tlg.jpg,common
 wine_rose,Rosé Wine Glass 150ml,wine,12,150,,common
 port,Port 90ml,wine,20,90,,common
 vermouth,Vermouth 90ml,wine,16,90,,common

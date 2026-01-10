@@ -53,7 +53,7 @@ export const ProfileCard = ({ profile, onSave }: ProfileCardProps) => {
         sexAtBirth: profile.sexAtBirth
       });
     }
-  }, [profile.weightKg, profile.heightCm, profile.sexAtBirth]); // Specific dependencies instead of full profile object
+  }, [form, profile.weightKg, profile.heightCm, profile.sexAtBirth]); // Specific dependencies instead of full profile object
 
   const handleBlur = () => {
     const values = form.getValues();
