@@ -23,11 +23,11 @@ export const Dialog = ({ open, onClose, children }: DialogProps) => {
     <div
       aria-modal="true"
       role="dialog"
-      className="fixed inset-0 z-50 flex items-center justify-center bg-black/40 px-4 backdrop-blur"
+      className="fixed inset-0 z-50 flex justify-center overflow-y-auto bg-black/40 px-4 py-8 backdrop-blur"
       onClick={onClose}
     >
       <div
-        className="w-full max-w-2xl rounded-2xl bg-white/70 p-6 shadow-2xl backdrop-blur-xl border border-white/50"
+        className="relative w-full max-w-2xl rounded-2xl bg-white/70 p-6 shadow-2xl backdrop-blur-xl border border-white/50 max-h-[90vh] overflow-y-auto"
         onClick={(e) => e.stopPropagation()}
       >
         {children}
