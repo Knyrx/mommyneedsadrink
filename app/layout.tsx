@@ -5,15 +5,17 @@ import { Inter } from "next/font/google";
 import "./globals.css";
 
 const inter = Inter({ subsets: ["latin"] });
+const assetPrefix = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+const logoPath = `${assetPrefix}/logo.png`;
 
 export const metadata: Metadata = {
   title: "Mommyneedsadrink | Breastmilk alcohol cooldown estimator",
   description:
     "Lokale, konservative Schätzung zur Abklingzeit von Alkohol in Muttermilch. Keine medizinische Beratung.",
   icons: {
-    icon: "/logo.png",
-    shortcut: "/logo.png",
-    apple: "/logo.png"
+    icon: logoPath,
+    shortcut: logoPath,
+    apple: logoPath
   }
 };
 

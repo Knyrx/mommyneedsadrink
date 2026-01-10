@@ -2,6 +2,7 @@ import Papa from "papaparse";
 import { DrinkDefinition } from "./types";
 
 let cachedDrinks: DrinkDefinition[] | null = null;
+const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 
 const normalizeNumber = (value: string) => {
   const parsed = Number(value);
@@ -11,7 +12,8 @@ const normalizeNumber = (value: string) => {
 export const loadDrinkDefinitions = async (): Promise<DrinkDefinition[]> => {
   if (cachedDrinks) return cachedDrinks;
 
-  const response = await fetch("/drinks.csv");
+  const csvUrl = `${basePath}/drinks.csv`;
+  const response = await fetch(csvUrl);
   const csvText = await response.text();
   const parsed = Papa.parse(csvText.trim(), {
     header: true,
